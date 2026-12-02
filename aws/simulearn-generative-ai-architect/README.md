@@ -1,4 +1,4 @@
-﻿# AWS SimuLearn — Generative AI Architect
+# AWS SimuLearn — Generative AI Architect
 
 Hands-on AWS learning path focused on cloud architecture, generative AI, machine learning, infrastructure, and security.
 
@@ -6,7 +6,7 @@ This repository documents practical exercises completed through AWS Skill Builde
 
 ## Progress
 
-**Completed:** 2 / 23 labs
+**Completed:** 3 / 23 labs
 
 ## Labs
 
@@ -14,7 +14,8 @@ This repository documents practical exercises completed through AWS Skill Builde
 |---|---|---|
 | 01 | Cloud Computing Fundamentals | Completed |
 | 02 | Cloud First Steps | Completed |
-| 03–23 | Remaining SimuLearn exercises | Not Started |
+| 03 | Introduction to Generative AI | Completed |
+| 04–23 | Remaining SimuLearn exercises | Not Started |
 
 ## Documentation Standards
 
@@ -27,5 +28,4 @@ Each completed lab documents:
 - Security considerations.
 - Lessons learned and relevant evidence.
 
-Screenshots and relevant implementation files are stored in each lab's directory.
-
+Screenshots and implementation files are stored in each lab's directory.
