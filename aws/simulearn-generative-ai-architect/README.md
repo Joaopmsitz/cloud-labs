@@ -6,14 +6,15 @@ This repository documents practical exercises completed through AWS Skill Builde
 
 ## Progress
 
-**Completed:** 1 / 23 labs
+**Completed:** 2 / 23 labs
 
 ## Labs
 
 | Lab | Topic | Status |
 |---|---|---|
 | 01 | Cloud Computing Fundamentals | Completed |
-| 02–23 | Remaining SimuLearn exercises | Not Started |
+| 02 | Cloud First Steps | Completed |
+| 03–23 | Remaining SimuLearn exercises | Not Started |
 
 ## Documentation Standards
 
@@ -26,5 +27,5 @@ Each completed lab documents:
 - Security considerations.
 - Lessons learned and relevant evidence.
 
-Screenshots are stored in each lab's `images/` directory.
+Screenshots and relevant implementation files are stored in each lab's directory.
 
