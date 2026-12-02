@@ -1,22 +1,19 @@
-﻿#!/bin/bash
+#!/bin/bash
 
-# AWS EC2 User Data
-# Lab 02 - Cloud First Steps
-# Display EC2 instance metadata in a web page.
-
-# User Data scripts execute as root by default.
-# Update system and install required packages.
+# AWS SimuLearn - Lab 02
+# Cloud First Steps
+# EC2 User Data - Instance Metadata Web Page
 
 yum update -y
 yum install -y httpd
 yum install -y git
 
-# Retrieve an IMDSv2 session token.
+# Retrieve IMDSv2 session token
 TOKEN=$(curl -fsS -X PUT \
   "http://169.254.169.254/latest/api/token" \
   -H "X-aws-ec2-metadata-token-ttl-seconds: 21600")
 
-# Retrieve instance metadata using the token.
+# Retrieve EC2 instance metadata
 META_INST_ID=$(curl -fsS \
   "http://169.254.169.254/latest/meta-data/instance-id" \
   -H "X-aws-ec2-metadata-token: $TOKEN")
@@ -29,7 +26,7 @@ META_INST_AZ=$(curl -fsS \
   "http://169.254.169.254/latest/meta-data/placement/availability-zone" \
   -H "X-aws-ec2-metadata-token: $TOKEN")
 
-# Create the web page.
+# Generate dynamic HTML page
 cat > /var/www/html/index.html <<EOF
 <!DOCTYPE html>
 <html lang="en">
@@ -64,13 +61,10 @@ cat > /var/www/html/index.html <<EOF
 <body>
     <div class="card">
         <h1>Your EC2 Instance is running!</h1>
-
         <p>Instance Id</p>
         <div class="value">${META_INST_ID}</div>
-
         <p>Instance Type</p>
         <div class="value">${META_INST_TYPE}</div>
-
         <p>Availability Zone</p>
         <div class="value">${META_INST_AZ}</div>
     </div>
@@ -78,5 +72,5 @@ cat > /var/www/html/index.html <<EOF
 </html>
 EOF
 
-# Start Apache HTTP Server.
+# Start Apache
 service httpd start
